@@ -1,1 +1,1 @@
-xxx
+Functions should be declared here
